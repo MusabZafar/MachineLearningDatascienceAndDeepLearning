@@ -1,0 +1,22 @@
+# Tested with CPython 3.13 on Windows. Use a dedicated environment.
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.16.3
+matplotlib==3.10.6
+seaborn==0.13.2
+plotly==6.3.0
+statsmodels==0.14.5
+joblib==1.5.2
+pillow==12.0.0
+openpyxl==3.1.5
+networkx==3.5
+mlxtend==0.23.4
+kneed==0.9.0
+hdbscan==0.8.44
+nltk==3.10.4
+requests==2.34.2
+ipykernel==7.4.0
+nbclient==0.10.2
+nbformat==5.10.4
+pytest==8.4.2
