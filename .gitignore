@@ -1,0 +1,39 @@
+# Local environments and credentials
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+# Generated files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+artifacts/
+uploads/
+*.joblib
+*.keras
+*.pkl
+*.pk1
+*.db
+logs/
+# Internal review and publication planning
+PROJECT_REVIEW.md
+GITHUB_UPLOAD_PLAN.md
+GITHUB_FILE_INVENTORY.csv
+LOCAL_VALIDATION.md
+# Local duplicates and deferred practice work
+/Project/
+/practice/
+/deep learning/
+/applied ml with fastapi/
+/Advanced Classfication_/
+
+# Keep only the five selected deployment samples in the publication scope
+/FlaskDeployment/Flask Deployment/sample images/*
+!/FlaskDeployment/Flask Deployment/sample images/img_1.jpg
+!/FlaskDeployment/Flask Deployment/sample images/img_2.jpg
+!/FlaskDeployment/Flask Deployment/sample images/img_3.jpg
+!/FlaskDeployment/Flask Deployment/sample images/img_4.jpg
+!/FlaskDeployment/Flask Deployment/sample images/img_5.jpg
