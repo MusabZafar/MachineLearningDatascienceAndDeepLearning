@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Digit recognition</h1>
+<p>Choose a 28 × 28 pixel PNG or JPEG, under 2 MB. Use a light digit on a dark background, like the included samples.</p>
+<form id="upload-file" enctype="multipart/form-data">
+  <label for="imageUpload">Digit image</label>
+  <input id="imageUpload" name="file" type="file" accept="image/png,image/jpeg" required>
+  <button id="btn-predict" type="submit">Predict</button>
+</form>
+<p class="loader" hidden>Predicting…</p>
+<p id="result" role="status" aria-live="polite"></p>
+{% endblock %}
