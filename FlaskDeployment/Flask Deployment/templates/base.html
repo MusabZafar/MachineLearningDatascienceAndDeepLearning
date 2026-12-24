@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digit recognition</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  <style>body{font-family:system-ui;max-width:44rem;margin:3rem auto;padding:1rem} input,button{padding:.75rem} #imageUpload{display:block!important} [hidden]{display:none!important}</style>
+</head>
+<body>
+  <main>{% block content %}{% endblock %}</main>
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>
